@@ -18,5 +18,12 @@ const QUESTIONS = [
         question: "Quel protocole sécurisé utilise-t-on pour communiquer avec un dépôt Git distant ?",
         options: ["FTP", "SSH", "HTTP brut", "Telnet"],
         reponseCorrecte: 1
+    },
+    {
+        question: "Que fait la commande git commit -m",
+        options: ["Enregistre les modifications dans l'index avec un message", 
+            "Supprime les fichiers suivis par Git", 
+            "Met à jour le dépôt distant", "Crée une nouvelle branche"],
+            reponseCorrecte: 0
     }
 ];
