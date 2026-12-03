@@ -7,13 +7,13 @@ body {
 header {
     padding: 1.5rem;
     text-align: center;
-    background: linear-gradient(90deg, #2563eb, #3b82f6);
+    background: linear-gradient(90deg, #4e7de2, #3b82f6);
 }
 #quiz-container {
     width: 90%;
     max-width: 600px;
     margin: 2rem auto;
-    background: #1e293b;
+    background: #1e2d45;
     padding: 2rem;
     border-radius: 8px;
     box-shadow: 0 4px 6px rgba(0,0,0,0.3);
@@ -23,7 +23,7 @@ header {
     width: 100%;
     padding: 0.75rem;
     margin: 0.5rem 0;
-    background: #334155;
+    background: #293342;
     color: white;
     border: none;
     border-radius: 4px;
